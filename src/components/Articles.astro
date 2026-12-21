@@ -11,8 +11,8 @@ interface Props {
 const { lang } = Astro.props;
 const t = getDictionary(lang).articles;
 const isEnglish = lang === "en";
-const getTitle = (item: Article) => (isEnglish ? item.titleEn : item.title);
-const getSource = (item: Article) => (isEnglish ? (item.sourceEn ?? item.source) : item.source);
+const getTitle = (item: Article) => (isEnglish ? item.titleEn || item.title : item.title);
+const getSource = (item: Article) => (isEnglish ? item.sourceEn || item.source : item.source);
 
 const groups = [
   { title: t.pressTitle, icon: "lucide:newspaper", items: pressArticles },
