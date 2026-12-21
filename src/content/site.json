@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Psychoterapia – miejsce na Twoją historię",
+    "title": "Psychoterapia – miejsce na Twoją historię!",
     "description": "Psychoterapia online dla osób dorosłych. Bezpieczna, przyjazna atmosfera i towarzyszenie w odkrywaniu własnej drogi."
   },
   "brand": "Psychoterapia",
@@ -179,7 +179,9 @@
         "paragraphs": [
           "Administratorem Twoich danych osobowych jest Magdalena Fiejdasz, prowadząca działalność gospodarczą pod firmą Magdalena Fiejdasz Psychoterapia, NIP: 113-199-93-64.",
           "W sprawach dotyczących danych osobowych możesz skontaktować się ze mną pod adresem e-mail: magdalena.fiejdasz@gmail.com."
-        ]
+        ],
+        "items": [],
+        "after": []
       },
       {
         "heading": "2. Jakie dane przetwarzam",
@@ -192,26 +194,33 @@
           "numer telefonu (jeśli go podasz),",
           "treść wiadomości,",
           "wersję językową strony, z której wysłano wiadomość."
-        ]
+        ],
+        "after": []
       },
       {
         "heading": "3. Cel i podstawa prawna",
         "paragraphs": [
           "Dane przetwarzam w celu odpowiedzi na Twoją wiadomość i prowadzenia korespondencji. Podstawą prawną jest Twoja zgoda (art. 6 ust. 1 lit. a RODO), wyrażona przez zaznaczenie pola w formularzu.",
           "Jeżeli w treści wiadomości podasz informacje o swoim zdrowiu, przetwarzam je na podstawie Twojej zgody (art. 9 ust. 2 lit. a RODO). Nie musisz ich podawać. Szczegóły dotyczące swojej sytuacji możemy omówić podczas rozmowy."
-        ]
+        ],
+        "items": [],
+        "after": []
       },
       {
         "heading": "4. Dobrowolność podania danych",
         "paragraphs": [
           "Podanie danych jest dobrowolne, ale imię i nazwisko, adres e-mail oraz treść wiadomości są niezbędne, abym mogła odpowiedzieć. Numer telefonu jest opcjonalny."
-        ]
+        ],
+        "items": [],
+        "after": []
       },
       {
         "heading": "5. Okres przechowywania",
         "paragraphs": [
           "Wiadomości z formularza przechowuję przez 12 miesięcy od zakończenia korespondencji, a następnie je usuwam. Jeśli wcześniej cofniesz zgodę, usunę je niezwłocznie."
-        ]
+        ],
+        "items": [],
+        "after": []
       },
       {
         "heading": "6. Odbiorcy danych",
@@ -248,7 +257,9 @@
         "heading": "8. Pliki cookies i dzienniki serwera",
         "paragraphs": [
           "Strona nie używa plików cookies ani narzędzi analitycznych i marketingowych. Dostawca hostingu może automatycznie zapisywać podstawowe dane techniczne połączenia (np. adres IP) w dziennikach serwera, w celu zapewnienia bezpieczeństwa i prawidłowego działania strony."
-        ]
+        ],
+        "items": [],
+        "after": []
       }
     ],
     "back": "Wróć na stronę główną"
