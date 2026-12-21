@@ -61,12 +61,12 @@ const openLabel = dictionary.articles.openLabel;
           <ul class="about__list">
             {
               t.experience.moreItems.map((item) =>
-                typeof item === "string" ? (
-                  <li>{item}</li>
-                ) : (
+                item.url && item.linkText ? (
                   <li>
                     {item.before}<a class="about__link" href={item.url} target="_blank" rel="noopener noreferrer">{item.linkText}<span class="sr-only"> ({openLabel})</span></a>{item.after}
                   </li>
+                ) : (
+                  <li>{item.before}</li>
                 )
               )
             }

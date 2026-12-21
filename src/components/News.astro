@@ -84,7 +84,7 @@ const groups = [
                       <p class="news__meta">
                         <span class="news__type">{t.types[event.type]}</span>
                         {dates && <span>{dates}</span>}
-                        {event.place && (
+                        {event.place?.[lang] && (
                           <span class="news__place">
                             <Icon name="lucide:map-pin" size={14} />
                             {event.place[lang]}
@@ -92,7 +92,7 @@ const groups = [
                         )}
                       </p>
                       <h4 class="news__title">{event.title[lang]}</h4>
-                      {event.description && <p class="news__description">{event.description[lang]}</p>}
+                      {event.description?.[lang] && <p class="news__description">{event.description[lang]}</p>}
                       {event.url && (
                         <a class="news__link" href={event.url} target="_blank" rel="noopener noreferrer">
                           {t.moreInfo}

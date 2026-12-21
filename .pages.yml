@@ -1,0 +1,437 @@
+i18n:
+  default: pl
+  locales:
+    - { code: pl, label: "Polski" }
+    - { code: en, label: "English" }
+content:
+  - name: site
+    label: "Teksty na stronie"
+    type: file
+    path: src/content/site.json
+    i18n:
+      scheme: files
+      path:
+        type: filename
+        position: suffix
+        default: omit
+    fields:
+      - name: meta
+        label: "Tytuł i opis strony (SEO)"
+        type: object
+        fields:
+          - name: title
+            label: "Tytuł strony"
+            type: string
+          - name: description
+            label: "Opis strony"
+            type: text
+      - name: brand
+        label: "Nazwa marki w nagłówku"
+        type: string
+      - name: nav
+        label: "Menu"
+        type: object
+        fields:
+          - name: menu
+            label: "Etykieta przycisku menu"
+            type: string
+          - name: about
+            label: "O mnie"
+            type: string
+          - name: services
+            label: "Oferta"
+            type: string
+          - name: articles
+            label: "Artykuły"
+            type: string
+          - name: news
+            label: "Aktualności"
+            type: string
+          - name: contact
+            label: "Kontakt"
+            type: string
+      - name: languageSwitch
+        label: "Przełącznik języka"
+        type: object
+        fields:
+          - name: text
+            label: "Tekst przycisku"
+            type: string
+          - name: label
+            label: "Opis dla czytników ekranu"
+            type: string
+      - name: hero
+        label: "Sekcja główna"
+        type: object
+        fields:
+          - name: title
+            label: "Nagłówek"
+            type: string
+          - name: intro
+            label: "Wstęp"
+            type: text
+          - name: emphasis
+            label: "Wyróżnione zdanie"
+            type: string
+          - name: closing
+            label: "Zakończenie"
+            type: text
+          - name: cta
+            label: "Przycisk: napisz do mnie"
+            type: string
+          - name: more
+            label: "Przycisk: dowiedz się więcej"
+            type: string
+      - name: about
+        label: "O mnie"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "Nadtytuł"
+            type: string
+          - name: imageAlt
+            label: "Opis zdjęcia"
+            type: string
+          - name: title
+            label: "Imię i nazwisko"
+            type: string
+          - name: role
+            label: "Specjalizacje"
+            type: string
+          - name: paragraphs
+            label: "Akapity"
+            type: text
+            list: true
+          - name: facts
+            label: "Liczby i fakty"
+            type: object
+            list: true
+            fields:
+              - name: value
+                label: "Wartość"
+                type: string
+              - name: label
+                label: "Opis"
+                type: string
+          - name: education
+            label: "Wykształcenie"
+            type: object
+            fields:
+              - name: title
+                label: "Tytuł"
+                type: string
+              - name: items
+                label: "Pozycje"
+                type: text
+                list: true
+          - name: experience
+            label: "Doświadczenie"
+            type: object
+            fields:
+              - name: title
+                label: "Tytuł"
+                type: string
+              - name: items
+                label: "Pozycje"
+                type: text
+                list: true
+              - name: moreLabel
+                label: "Napis przycisku „Zobacz więcej”"
+                type: string
+              - name: moreItems
+                label: "Pozycje rozwijane"
+                description: "Zwykła pozycja: wypełnij tylko „Tekst”. Pozycja z linkiem: wypełnij też „Tekst linku” i „Adres linku”."
+                type: object
+                list: true
+                fields:
+                  - name: before
+                    label: "Tekst"
+                    type: text
+                  - name: linkText
+                    label: "Tekst linku (opcjonalnie)"
+                    type: string
+                  - name: after
+                    label: "Tekst po linku (opcjonalnie)"
+                    type: string
+                  - name: url
+                    label: "Adres linku (opcjonalnie)"
+                    type: string
+      - name: services
+        label: "Oferta"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "Nadtytuł"
+            type: string
+          - name: title
+            label: "Nagłówek"
+            type: string
+          - name: items
+            label: "Grupy"
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: "Nazwa grupy"
+                type: string
+              - name: points
+                label: "Punkty"
+                type: string
+                list: true
+      - name: articles
+        label: "Artykuły (teksty sekcji)"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "Nadtytuł"
+            type: string
+          - name: title
+            label: "Nagłówek"
+            type: string
+          - name: pressTitle
+            label: "Tytuł listy: prasa i portale"
+            type: string
+          - name: journalTitle
+            label: "Tytuł listy: czasopismo branżowe"
+            type: string
+          - name: journalLink
+            label: "Napis linku do wszystkich publikacji"
+            type: string
+          - name: openLabel
+            label: "Opis dla czytników ekranu (link w nowej karcie)"
+            type: string
+      - name: news
+        label: "Aktualności (teksty sekcji)"
+        type: object
+        fields:
+          - name: eyebrow
+            label: "Nadtytuł"
+            type: string
+          - name: title
+            label: "Nagłówek"
+            type: string
+          - name: intro
+            label: "Wstęp"
+            type: string
+          - name: upcomingTitle
+            label: "Tytuł listy: nadchodzące"
+            type: string
+          - name: pastTitle
+            label: "Tytuł listy: zrealizowane"
+            type: string
+          - name: types
+            label: "Nazwy rodzajów wydarzeń"
+            type: object
+            fields:
+              - name: retreat
+                label: "Wyjazd"
+                type: string
+              - name: conference
+                label: "Konferencja"
+                type: string
+              - name: workshop
+                label: "Warsztaty"
+                type: string
+              - name: training
+                label: "Szkolenie"
+                type: string
+          - name: moreInfo
+            label: "Napis linku „Więcej informacji”"
+            type: string
+          - name: openLabel
+            label: "Opis dla czytników ekranu (link w nowej karcie)"
+            type: string
+      - name: contact
+        label: "Kontakt"
+        type: object
+        fields:
+          - name: title
+            label: "Nagłówek"
+            type: string
+          - name: form
+            label: "Formularz"
+            type: object
+            fields:
+              - name: name
+                label: "Etykieta: imię i nazwisko"
+                type: string
+              - name: email
+                label: "Etykieta: e-mail"
+                type: string
+              - name: phone
+                label: "Etykieta: telefon"
+                type: string
+              - name: optional
+                label: "Dopisek „opcjonalnie”"
+                type: string
+              - name: message
+                label: "Etykieta: wiadomość"
+                type: string
+              - name: messagePlaceholder
+                label: "Podpowiedź w polu wiadomości"
+                type: string
+              - name: consentBefore
+                label: "Zgoda: tekst przed linkiem do polityki"
+                type: text
+              - name: consentLink
+                label: "Zgoda: tekst linku do polityki"
+                type: string
+              - name: submit
+                label: "Przycisk wysyłania"
+                type: string
+              - name: sending
+                label: "Komunikat: wysyłanie"
+                type: string
+              - name: success
+                label: "Komunikat: sukces"
+                type: string
+              - name: error
+                label: "Komunikat: błąd"
+                type: string
+      - name: footer
+        label: "Stopka"
+        type: object
+        fields:
+          - name: rights
+            label: "Prawa zastrzeżone"
+            type: string
+          - name: privacy
+            label: "Link do polityki prywatności"
+            type: string
+          - name: credit
+            label: "Podpis wykonawcy"
+            type: string
+      - name: privacy
+        label: "Polityka prywatności"
+        type: object
+        fields:
+          - name: title
+            label: "Tytuł"
+            type: string
+          - name: metaTitle
+            label: "Tytuł karty przeglądarki"
+            type: string
+          - name: sections
+            label: "Sekcje"
+            description: "Treść prawna. Zmiany w tej sekcji najlepiej konsultować z prawnikiem."
+            type: object
+            list: true
+            fields:
+              - name: heading
+                label: "Nagłówek sekcji"
+                type: string
+              - name: paragraphs
+                label: "Akapity"
+                type: text
+                list: true
+              - name: items
+                label: "Lista punktów (opcjonalnie)"
+                type: string
+                list: true
+              - name: after
+                label: "Akapity po liście (opcjonalnie)"
+                type: text
+                list: true
+          - name: back
+            label: "Napis linku powrotu"
+            type: string
+      - name: notFound
+        label: "Strona 404"
+        type: object
+        fields:
+          - name: title
+            label: "Tytuł"
+            type: string
+          - name: metaTitle
+            label: "Tytuł karty przeglądarki"
+            type: string
+          - name: text
+            label: "Tekst"
+            type: string
+          - name: back
+            label: "Napis linku powrotu"
+            type: string
+  - name: events
+    label: "Wydarzenia"
+    type: file
+    path: src/content/events.json
+    list: true
+    description: "Wydarzenia dzielą się same na nadchodzące i zrealizowane na podstawie dat."
+    fields:
+      - name: type
+        label: "Rodzaj"
+        type: select
+        required: true
+        options:
+          values:
+            - { value: retreat, label: "Wyjazd" }
+            - { value: conference, label: "Konferencja" }
+            - { value: workshop, label: "Warsztaty" }
+            - { value: training, label: "Szkolenie" }
+      - name: title
+        label: "Tytuł"
+        type: object
+        fields:
+          - name: pl
+            label: "Polski"
+            type: string
+          - name: en
+            label: "Angielski"
+            type: string
+      - name: place
+        label: "Miejsce"
+        type: object
+        fields:
+          - name: pl
+            label: "Polski"
+            type: string
+          - name: en
+            label: "Angielski"
+            type: string
+      - name: description
+        label: "Opis"
+        type: object
+        fields:
+          - name: pl
+            label: "Polski"
+            type: text
+          - name: en
+            label: "Angielski"
+            type: text
+      - name: startDate
+        label: "Data rozpoczęcia"
+        type: date
+      - name: endDate
+        label: "Data zakończenia (opcjonalnie)"
+        type: date
+      - name: url
+        label: "Link „Więcej informacji” (opcjonalnie)"
+        type: string
+  - name: articles
+    label: "Artykuły i publikacje"
+    type: file
+    path: src/content/articles.json
+    fields:
+      - name: press
+        label: "W prasie i portalach"
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "Tytuł (polski)", type: string }
+          - { name: titleEn, label: "Tytuł (angielski)", type: string }
+          - { name: source, label: "Źródło (polski)", type: string }
+          - { name: url, label: "Link do artykułu", type: string }
+      - name: journal
+        label: "Czasopismo branżowe"
+        type: object
+        list: true
+        fields:
+          - { name: title, label: "Tytuł (polski)", type: string }
+          - { name: titleEn, label: "Tytuł (angielski)", type: string }
+          - { name: source, label: "Źródło (polski)", type: string }
+          - { name: sourceEn, label: "Źródło (angielski)", type: string }
+          - { name: year, label: "Rok", type: number }
+      - { name: journalUrl, label: "Link do wszystkich publikacji", type: string }
+settings:
+  content:
+    merge: true
